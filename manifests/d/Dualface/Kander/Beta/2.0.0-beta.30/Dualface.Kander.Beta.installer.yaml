@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: Dualface.Kander.Beta
+PackageVersion: 2.0.0-beta.30
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: kander.exe
+    PortableCommandAlias: kander
+UpgradeBehavior: install
+ReleaseDate: 2026-12-21
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/dualface/kander/releases/download/v2.0.0-beta.30/kander-windows-amd64.zip
+    InstallerSha256: 51E2270962F2B82FF77597A703C3B4FFA5F3A99AACC95D108D97B17E6D8E83BC
+  - Architecture: arm64
+    InstallerUrl: https://github.com/dualface/kander/releases/download/v2.0.0-beta.30/kander-windows-arm64.zip
+    InstallerSha256: D036F1F29B18521EE34C613EB6CAA8C344B3EE49D6595B0257BF477E9911BBE8
+ManifestType: installer
+ManifestVersion: 1.10.0
